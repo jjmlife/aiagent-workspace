@@ -1,0 +1,22 @@
+{
+  "name": "agent-tool",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:hello": "node src/hello-langchain.mjs",
+    "file-read": "node src/file-read.mjs",
+    "tool-file-read": "node src/tool-file-read.mjs",
+    "exec": "node src/node-exec.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "dependencies": {
+    "@langchain/core": "^1.1.21",
+    "@langchain/openai": "^1.2.0",
+    "dotenv": "^17.2.3",
+    "zod": "^4.3.6"
+  }
+}
